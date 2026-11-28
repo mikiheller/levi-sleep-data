@@ -10009,5 +10009,19 @@
   "night_type": "resettled",
   "waking_note": "Levi woke up while Jake was changing his diaper.",
   "raw_notes": "Fell asleep: 8:13pm | Awake period: 1:30am - 4:59am (Note: Levi woke up while Jake was changing his diaper) | Woke up: 8:13am (post ts 1795826683.400959, Nov 27)"
+ },
+ {
+  "date": "2026-11-27",
+  "bedtime": "9:38pm",
+  "bedtime_decimal": 21.63,
+  "wake_time": "6:54am",
+  "wake_time_decimal": 30.9,
+  "total_sleep_hours": 9.27,
+  "total_awake_hours": 0,
+  "night_wakings": 0,
+  "waking_details": [],
+  "night_type": "full",
+  "waking_note": "No wakings mentioned; uninterrupted sleep not confirmed.",
+  "raw_notes": "Fell asleep: 9:38pm | Woke up: 6:54am (post ts 1795891725.793899, Nov 28)"
  }
 ]
