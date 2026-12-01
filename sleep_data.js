@@ -10056,21 +10056,19 @@ const SLEEP_DATA = [
   "date": "2026-11-30",
   "bedtime": "8:15pm",
   "bedtime_decimal": 20.25,
-  "wake_time": null,
-  "wake_time_decimal": null,
-  "total_sleep_hours": null,
-  "total_awake_hours": null,
+  "wake_time": "5:30am",
+  "wake_time_decimal": 29.5,
+  "total_sleep_hours": 6.43,
+  "total_awake_hours": 2.82,
   "night_wakings": 1,
   "waking_details": [
    {
     "wake_time": "11:41pm",
-    "return_time": null,
-    "duration_hours": null
+    "return_time": "2:30am",
+    "duration_hours": 2.82
    }
   ],
-  "night_type": "no_data",
-  "waking_note": "Incomplete night: final wake and return to sleep not documented, so sleep hours are not calculated and the night is left out of averages. Levi got up from his bed at 1:26am and left his room at 1:29am.",
-  "raw_notes": "Fell asleep: 8:15pm | Awake period: 11:41pm - (open) (1:26am Levi got up from his bed; 1:29am Levi left his room) | FINAL WAKE UNKNOWN: post has no wake time and no thread reply; sleep hours not calculated (post ts 1796154104.239319, Dec 1)",
-  "hours_partial": true
+  "night_type": "resettled",
+  "raw_notes": "Fell asleep: 8:15pm | Awake period: 11:41pm - 2:30am (1:26am Levi got up from his bed; 1:29am Levi left his room) | Woke up: 5:30am (post as edited by Sheryl, ts 1796154104.239319, Dec 1) | Slack thread clarification (reply by Miki Heller): He came up here, I gave him sleep meds at 1:40, he fell back asleep by probably 2:30, woke up at 5:30 (return time approximate)"
  }
 ];
