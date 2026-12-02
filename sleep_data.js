@@ -10070,5 +10070,19 @@ const SLEEP_DATA = [
   ],
   "night_type": "resettled",
   "raw_notes": "Fell asleep: 8:15pm | Awake period: 11:41pm - 2:30am (1:26am Levi got up from his bed; 1:29am Levi left his room) | Woke up: 5:30am (post as edited by Sheryl, ts 1796154104.239319, Dec 1) | Slack thread clarification (reply by Miki Heller): He came up here, I gave him sleep meds at 1:40, he fell back asleep by probably 2:30, woke up at 5:30 (return time approximate)"
+ },
+ {
+  "date": "2026-12-01",
+  "bedtime": "8:57pm",
+  "bedtime_decimal": 20.95,
+  "wake_time": "7:14am",
+  "wake_time_decimal": 31.23,
+  "total_sleep_hours": 10.28,
+  "total_awake_hours": 0,
+  "night_wakings": 0,
+  "waking_details": [],
+  "night_type": "full",
+  "waking_note": "12:52am-4:30am Levi woke briefly a few times, shifting around and opening his eyes before settling back to sleep (no durations given; not counted as wakings).",
+  "raw_notes": "Fell asleep: 8:57pm | Woke up: 7:14am | Note: 12:52am-4:30am Levi woke briefly a few times, shifting around and opening his eyes before settling back to sleep. This continued until 4:30am (post ts 1796244721.917539, Dec 2)"
  }
 ];
