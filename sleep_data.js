@@ -10089,21 +10089,14 @@ const SLEEP_DATA = [
   "date": "2026-12-02",
   "bedtime": "8:33pm",
   "bedtime_decimal": 20.55,
-  "wake_time": null,
-  "wake_time_decimal": null,
-  "total_sleep_hours": null,
-  "total_awake_hours": null,
-  "night_wakings": 1,
-  "waking_details": [
-   {
-    "wake_time": "4:15am",
-    "return_time": null,
-    "duration_hours": null
-   }
-  ],
-  "night_type": "no_data",
-  "waking_note": "Incomplete night: final wake and return to sleep not documented, so sleep hours are not calculated and the night is left out of averages. Levi got up and left his room at 4:19am.",
-  "raw_notes": "Fell asleep: 8:33pm | Awake period: 4:15am - (open) (4:19am Levi got up and left his room) | FINAL WAKE UNKNOWN: post has no wake time and no thread reply; sleep hours not calculated (post ts 1796321780.788299, Dec 3)",
-  "hours_partial": true
+  "wake_time": "4:15am",
+  "wake_time_decimal": 28.25,
+  "total_sleep_hours": 7.7,
+  "total_awake_hours": 0,
+  "night_wakings": 0,
+  "waking_details": [],
+  "night_type": "early_wake",
+  "waking_note": "No wakings mentioned before the final wake.",
+  "raw_notes": "Fell asleep: 8:33pm | Woke up: 4:15am (4:19am Levi got up and left his room) (post as edited by Sheryl, ts 1796321780.788299, Dec 3) | Slack thread clarification (reply by Miki Heller): Noting that he did not go back to sleep and we did not give any sleep meds in the middle of the night"
  }
 ];
