@@ -10098,5 +10098,19 @@ const SLEEP_DATA = [
   "night_type": "early_wake",
   "waking_note": "No wakings mentioned before the final wake.",
   "raw_notes": "Fell asleep: 8:33pm | Woke up: 4:15am (4:19am Levi got up and left his room) (post as edited by Sheryl, ts 1796321780.788299, Dec 3) | Slack thread clarification (reply by Miki Heller): Noting that he did not go back to sleep and we did not give any sleep meds in the middle of the night"
+ },
+ {
+  "date": "2026-12-03",
+  "bedtime": "9:11pm",
+  "bedtime_decimal": 21.18,
+  "wake_time": "6:08am",
+  "wake_time_decimal": 30.13,
+  "total_sleep_hours": 8.95,
+  "total_awake_hours": 0,
+  "night_wakings": 0,
+  "waking_details": [],
+  "night_type": "full",
+  "waking_note": "No wakings mentioned; uninterrupted sleep not confirmed.",
+  "raw_notes": "Fell asleep: 9:11pm | Woke up: 6:08am (post ts 1796431365.766059, Dec 4)"
  }
 ];
