@@ -10126,5 +10126,19 @@ const SLEEP_DATA = [
   "night_type": "full",
   "waking_note": "No wakings mentioned; uninterrupted sleep not confirmed.",
   "raw_notes": "Fell asleep: 8:30pm | Woke up: 5:42am (post ts 1796499486.156919, Dec 5)"
+ },
+ {
+  "date": "2026-12-05",
+  "bedtime": "8:03pm",
+  "bedtime_decimal": 20.05,
+  "wake_time": "5:54am",
+  "wake_time_decimal": 29.9,
+  "total_sleep_hours": 9.85,
+  "total_awake_hours": 0,
+  "night_wakings": 0,
+  "waking_details": [],
+  "night_type": "full",
+  "waking_note": "No wakings mentioned; uninterrupted sleep not confirmed.",
+  "raw_notes": "Fell asleep: 8:03pm | Woke up: 5:54am (post ts 1796611286.198899, Dec 6)"
  }
 ];
