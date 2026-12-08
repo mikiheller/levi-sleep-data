@@ -10145,21 +10145,33 @@ const SLEEP_DATA = [
   "date": "2026-12-06",
   "bedtime": "8:10pm",
   "bedtime_decimal": 20.17,
-  "wake_time": null,
-  "wake_time_decimal": null,
-  "total_sleep_hours": null,
-  "total_awake_hours": null,
+  "wake_time": "3:07am",
+  "wake_time_decimal": 27.12,
+  "total_sleep_hours": 6.95,
+  "total_awake_hours": 0,
+  "night_wakings": 0,
+  "waking_details": [],
+  "night_type": "early_wake",
+  "waking_note": "No wakings mentioned; uninterrupted sleep not confirmed. Levi got up and left his room at 3:31am (Jake and Miki in thread: he did not go back to sleep, no extra sleep meds given).",
+  "raw_notes": "Fell asleep: 8:10pm | Woke up: 3:07am (3:31am Levi got up and left his room; post as edited by Sheryl, ts 1796679480.684019, Dec 7) | Slack thread clarification: Jake Heller: \"He didn't go back down after\" | Slack thread clarification: Miki Heller: \"Noting that he did not go back to sleep and we did not give extra sleep meds\""
+ },
+ {
+  "date": "2026-12-07",
+  "bedtime": "8:15pm",
+  "bedtime_decimal": 20.25,
+  "wake_time": "7:51am",
+  "wake_time_decimal": 31.85,
+  "total_sleep_hours": 9.23,
+  "total_awake_hours": 2.37,
   "night_wakings": 1,
   "waking_details": [
    {
-    "wake_time": "3:07am",
-    "return_time": null,
-    "duration_hours": null
+    "wake_time": "1:45am",
+    "return_time": "4:07am",
+    "duration_hours": 2.37
    }
   ],
-  "night_type": "no_data",
-  "waking_note": "Incomplete night: no formal final wake time documented, so sleep hours are not calculated and the night is left out of averages. Levi got up and left his room at 3:31am. Thread replies from Jake and Miki say he did not go back to sleep and no extra sleep meds were given.",
-  "raw_notes": "Fell asleep: 8:10pm | Awake period: 3:07am - (open) (3:31am Levi got up and left his room) | FINAL WAKE UNKNOWN: post has no wake time; sleep hours not calculated (post ts 1796679480.684019, Dec 7) | Slack thread clarification: Jake Heller: \"He didn't go back down after\" | Slack thread clarification: Miki Heller: \"Noting that he did not go back to sleep and we did not give extra sleep meds\"",
-  "hours_partial": true
+  "night_type": "resettled",
+  "raw_notes": "Fell asleep: 8:15pm | Awake period: 1:45am - 4:07am | Woke up: 7:51am (post ts 1796752724.623139, Dec 8)"
  }
 ];
