@@ -10173,5 +10173,19 @@
   ],
   "night_type": "resettled",
   "raw_notes": "Fell asleep: 8:15pm | Awake period: 1:45am - 4:07am | Woke up: 7:51am (post ts 1796752724.623139, Dec 8) | Slack thread clarification: Miki Heller: \"Noting that he stayed in his bed during the awake period\""
+ },
+ {
+  "date": "2026-12-08",
+  "bedtime": "9:12pm",
+  "bedtime_decimal": 21.2,
+  "wake_time": "6:10am",
+  "wake_time_decimal": 30.17,
+  "total_sleep_hours": 8.97,
+  "total_awake_hours": 0,
+  "night_wakings": 0,
+  "waking_details": [],
+  "night_type": "full",
+  "waking_note": "No wakings mentioned; uninterrupted sleep not confirmed.",
+  "raw_notes": "Fell asleep: 9:12pm | Woke up: 6:10am (post ts 1796881174.886869, Dec 9)"
  }
 ]
