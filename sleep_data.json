@@ -10292,5 +10292,18 @@
   "waking_details": [],
   "night_type": "full",
   "raw_notes": "Fell asleep: 8:19pm | Woke up: 5:32am | 5:48am Levi got up and left his room | Woke up briefly: 1:49am (brief, duration not given, not counted) (post ts 1797440509.752459, Dec 16)"
+ },
+ {
+  "date": "2026-12-16",
+  "bedtime": "9:13pm",
+  "bedtime_decimal": 21.22,
+  "wake_time": "5:28am",
+  "wake_time_decimal": 29.47,
+  "total_sleep_hours": 8.25,
+  "total_awake_hours": 0,
+  "night_wakings": 0,
+  "waking_details": [],
+  "night_type": "early_wake",
+  "raw_notes": "Fell asleep: 9:13pm | Woke up: 5:28am | 6am Levi got up and left his room | Woke up briefly: 1:27am (brief, duration not given, not counted) (post ts 1797550160.631849, Dec 17)"
  }
 ]
