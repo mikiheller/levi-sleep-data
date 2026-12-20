@@ -10333,5 +10333,24 @@ const SLEEP_DATA = [
   "night_type": "full",
   "waking_note": "No wakings mentioned; uninterrupted sleep not confirmed.",
   "raw_notes": "Fell asleep: 8:50pm | Woke up: 6:42am (post ts 1797730049.002629, Dec 19)"
+ },
+ {
+  "date": "2026-12-19",
+  "bedtime": "9:00pm",
+  "bedtime_decimal": 21.0,
+  "wake_time": "5:08am",
+  "wake_time_decimal": 29.13,
+  "total_sleep_hours": 7.58,
+  "total_awake_hours": 0.55,
+  "night_wakings": 1,
+  "waking_details": [
+   {
+    "wake_time": "11:37pm",
+    "return_time": "12:10am",
+    "duration_hours": 0.55
+   }
+  ],
+  "night_type": "early_wake",
+  "raw_notes": "Fell asleep: 9pm | Awake period: 11:37 - 12:10am (start read as 11:37pm from the overnight sequence) | Woke up: 5:08am | 5:29am Levi got up and left his room | Just a quick note that Levi nearly tripped over his blanket while getting out of bed (post ts 1797791976.890659, Dec 20)"
  }
 ];
