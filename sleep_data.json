@@ -10352,5 +10352,25 @@
   ],
   "night_type": "early_wake",
   "raw_notes": "Fell asleep: 9pm | Awake period: 11:37 - 12:10am (start read as 11:37pm from the overnight sequence) | Woke up: 5:08am | 5:29am Levi got up and left his room | Just a quick note that Levi nearly tripped over his blanket while getting out of bed (post ts 1797791976.890659, Dec 20)"
+ },
+ {
+  "date": "2026-12-20",
+  "bedtime": "9:16pm",
+  "bedtime_decimal": 21.27,
+  "wake_time": "9:36am",
+  "wake_time_decimal": 33.6,
+  "total_sleep_hours": 11.08,
+  "total_awake_hours": 1.25,
+  "night_wakings": 1,
+  "waking_details": [
+   {
+    "wake_time": "4:18am",
+    "return_time": "5:33am",
+    "duration_hours": 1.25
+   }
+  ],
+  "night_type": "resettled",
+  "raw_notes": "Fell asleep: 9:16pm | Awake period: 4:18am - 5:33am | Woke up: 9:36am | Woke up briefly: 8am (duration not given, not counted) (post ts 1797879375.075899, Dec 21)",
+  "waking_note": "Brief 8am waking reported; duration not given, not counted."
  }
 ]
