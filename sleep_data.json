@@ -10386,5 +10386,24 @@
   "night_type": "full",
   "raw_notes": "Fell asleep: 10:02pm | Woke up: 8:20am (post ts 1798006111.998019, Dec 22)",
   "waking_note": "No wakings mentioned; uninterrupted sleep not confirmed."
+ },
+ {
+  "date": "2026-12-25",
+  "bedtime": "9:24pm",
+  "bedtime_decimal": 21.4,
+  "wake_time": "7:41am",
+  "wake_time_decimal": 31.68,
+  "total_sleep_hours": 8.08,
+  "total_awake_hours": 2.2,
+  "night_wakings": 1,
+  "waking_details": [
+   {
+    "wake_time": "3am",
+    "return_time": "5:12am",
+    "duration_hours": 2.2
+   }
+  ],
+  "night_type": "resettled",
+  "raw_notes": "Fell asleep: 9:24pm | Awake period: 3am - 5:12am | Woke up: 7:41am (post ts 1798382328.578299, Dec 27)"
  }
 ]
