@@ -10419,5 +10419,19 @@
   "night_type": "full",
   "raw_notes": "Fell asleep: 9:29pm | Woke up: 7:01am (post ts 1798429936.672499, Dec 27)",
   "waking_note": "No wakings mentioned; uninterrupted sleep not confirmed."
+ },
+ {
+  "date": "2026-12-27",
+  "bedtime": "10:10pm",
+  "bedtime_decimal": 22.17,
+  "wake_time": "7:19am",
+  "wake_time_decimal": 31.32,
+  "total_sleep_hours": 9.15,
+  "total_awake_hours": 0,
+  "night_wakings": 0,
+  "waking_details": [],
+  "night_type": "full",
+  "raw_notes": "Fell asleep: 10:10pm | Woke up: 7:19am (post ts 1798485702.454879, Dec 28)",
+  "waking_note": "No wakings mentioned; uninterrupted sleep not confirmed."
  }
 ]
