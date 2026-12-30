@@ -10440,14 +10440,26 @@
   "bedtime_decimal": 21.02,
   "wake_time": "8:20am",
   "wake_time_decimal": 32.33,
-  "total_sleep_hours": null,
-  "total_awake_hours": null,
+  "total_sleep_hours": 11.31,
+  "total_awake_hours": 0,
   "night_wakings": 0,
   "waking_details": [],
-  "night_type": "no_data",
-  "waking_note": "DATE UNCONFIRMED: Sheryl's Dec 29 post is labeled 'December 27' (a second post with that label). Posted Dec 29 9:24am, which fits the night of Dec 28 by her usual pattern, but no source states it, so the night is left out of averages until confirmed. Reported: asleep 9:01pm, woke 8:20am, brief wakes at 10:58pm, 1:51am, 2:04am, 2:27am, 3:20am, 6:31am, 7:38am, each under 5 minutes.",
-  "raw_notes": "POST LABEL: 'December 27' (second post with that label; first was posted Dec 28) | Fell asleep: 9:01pm | Woke up: 8:20am | Woke up briefly: 10:58pm, 1:51am, 2:04am, 2:27am, 3:20am, 6:31am, 7:38am | Slack thread clarification: Levi was only awake briefly each time, for less than 5 minutes (post ts 1798565095.574309, Dec 29) | Totals not calculated while the date is unconfirmed (would be about 11.3h)",
-  "hours_partial": true,
-  "date_unconfirmed": true
+  "night_type": "full",
+  "waking_note": "Brief wakes at 10:58pm, 1:51am, 2:04am, 2:27am, 3:20am, 6:31am, 7:38am, each under 5 minutes, not counted.",
+  "raw_notes": "Fell asleep: 9:01pm | Woke up: 8:20am | Woke up briefly: 10:58pm, 1:51am, 2:04am, 2:27am, 3:20am, 6:31am, 7:38am | Slack thread clarification: Levi was only awake briefly each time, for less than 5 minutes (post ts 1798565095.574309, Dec 29; label corrected from 'December 27' to 'December 28' by Sheryl on Dec 30)"
+ },
+ {
+  "date": "2026-12-29",
+  "bedtime": "9:22pm",
+  "bedtime_decimal": 21.37,
+  "wake_time": "7:22am",
+  "wake_time_decimal": 31.37,
+  "total_sleep_hours": 10.0,
+  "total_awake_hours": 0,
+  "night_wakings": 0,
+  "waking_details": [],
+  "night_type": "full",
+  "raw_notes": "Fell asleep: 9:22pm | Woke up: 7:22am | Woke up briefly: 11:08pm, 4:45am, 5:21am (duration not given, not counted) (post ts 1798652591.235999, Dec 30)",
+  "waking_note": "Brief wakes at 11:08pm, 4:45am, 5:21am reported; duration not given, not counted."
  }
 ]
