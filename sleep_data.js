@@ -10461,5 +10461,19 @@ const SLEEP_DATA = [
   "night_type": "full",
   "raw_notes": "Fell asleep: 9:22pm | Woke up: 7:22am | Woke up briefly: 11:08pm, 4:45am, 5:21am (duration not given, not counted) (post ts 1798652591.235999, Dec 30)",
   "waking_note": "Brief wakes at 11:08pm, 4:45am, 5:21am reported; duration not given, not counted."
+ },
+ {
+  "date": "2026-12-30",
+  "bedtime": "9:32pm",
+  "bedtime_decimal": 21.53,
+  "wake_time": "8:35am",
+  "wake_time_decimal": 32.58,
+  "total_sleep_hours": 11.05,
+  "total_awake_hours": 0,
+  "night_wakings": 0,
+  "waking_details": [],
+  "night_type": "full",
+  "raw_notes": "Fell asleep: 9:32pm | Woke up: 8:35am | Woke up briefly: 3:46am (duration not given, not counted) (post ts 1798738768.482249, Dec 31)",
+  "waking_note": "Brief 3:46am waking reported; duration not given, not counted."
  }
 ];
