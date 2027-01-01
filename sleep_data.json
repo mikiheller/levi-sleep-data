@@ -10475,5 +10475,25 @@
   "night_type": "full",
   "raw_notes": "Fell asleep: 9:32pm | Woke up: 8:35am | Woke up briefly: 3:46am (duration not given, not counted) (post ts 1798738768.482249, Dec 31)",
   "waking_note": "Brief 3:46am waking reported; duration not given, not counted."
+ },
+ {
+  "date": "2026-12-31",
+  "bedtime": "9:33pm",
+  "bedtime_decimal": 21.55,
+  "wake_time": "8:25am",
+  "wake_time_decimal": 32.42,
+  "total_sleep_hours": 9.0,
+  "total_awake_hours": 1.87,
+  "night_wakings": 1,
+  "waking_details": [
+   {
+    "wake_time": "3:23am",
+    "return_time": "5:15am",
+    "duration_hours": 1.87
+   }
+  ],
+  "night_type": "resettled",
+  "raw_notes": "Fell asleep: 9:33pm | Awake period: 3:23am - 5:15am | Woke up: 8:25am | Woke up briefly: 10:07pm, 2:01am, 2:50am, 7:03am (duration not given, not counted) (post ts 1798824528.562359, Jan 1)",
+  "waking_note": "Brief wakes at 10:07pm, 2:01am, 2:50am, 7:03am reported; duration not given, not counted."
  }
 ]
